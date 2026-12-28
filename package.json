@@ -1,0 +1,15 @@
+{
+  "name": "dance-dance-erolution-community",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DanceDanceErolution community backend and static game files",
+  "main": "DanceDanceErolution.js",
+  "scripts": {
+    "start": "node DanceDanceErolution.js",
+    "dev": "node DanceDanceErolution.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
